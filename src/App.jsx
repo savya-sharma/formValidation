@@ -190,7 +190,7 @@ const App = () => {
                 value={data.phone}
                 className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
-              {error.name && <p className="text-red-500">{error.name}</p>}
+              {error.name && <p className="text-red-500">{error.phone}</p>}
             </div>
 
             <div className="form-control mb-4">
@@ -204,7 +204,7 @@ const App = () => {
                 value={data.email}
                 className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
-              {error.name && <p className="text-red-500">{error.name}</p>}
+              {error.name && <p className="text-red-500">{error.email}</p>}
             </div>
 
             <div className="form-control mb-4">
@@ -261,7 +261,7 @@ const App = () => {
                   <span className="ml-2">Other</span>
                 </label>
               </div>
-                  {error.name && <p className="text-red-500">{error.name}</p>}
+              {error.name && <p className="text-red-500">{error.name}</p>}
             </div>
 
             <div className="form-control mb-6">
